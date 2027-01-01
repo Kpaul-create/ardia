@@ -21,7 +21,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "playwright-core": "1.66.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.5",
     "subset-font": "^2.9.0",
     "tsrs": "7.1.0",
     "typescript": "^5.9.3",
